@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="#E1BEE7"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="8dp"
+    app:cardUseCompatPadding="true">
+
+    <!-- Contenedor principal del item -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:orientation="vertical">
+
+        <!-- ==========================================
+             SECCIÓN DE DATOS (3 TextViews)
+             ========================================== -->
+
+        <!-- TextView 1: Primer atributo -->
+        <TextView
+            android:id="@+id/lblAtributo1ViewModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:text="@string/atributo1"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- TextView 2: Segundo atributo -->
+        <TextView
+            android:id="@+id/lblAtributo2ViewModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:text="@string/atributo2"
+            android:textColor="#424242"
+            android:textSize="16sp" />
+
+        <!-- TextView 3: Tercer atributo -->
+        <TextView
+            android:id="@+id/lblAtributo3ViewModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:text="@string/atributo3"
+            android:textColor="#616161"
+            android:textSize="16sp" />
+
+        <!-- ==========================================
+             SECCIÓN DE BOTONES (2 ImageButtons)
+             ========================================== -->
+
+        <!-- Contenedor horizontal para los botones -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <!-- Botón 1: ELIMINAR (icono de papelera) -->
+            <ImageButton
+                android:id="@+id/btnAccion1ViewModel"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_margin="4dp"
+                android:backgroundTint="#00FFFFFF"
+                app:srcCompat="@android:drawable/ic_menu_delete"
+                app:tint="#D32F2F" />
+
+            <!-- Botón 2: EDITAR (icono de lápiz) -->
+            <ImageButton
+                android:id="@+id/btnAccion2ViewModel"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_margin="4dp"
+                android:backgroundTint="#00FFFFFF"
+                app:srcCompat="@android:drawable/ic_menu_edit"
+                app:tint="#1976D2" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

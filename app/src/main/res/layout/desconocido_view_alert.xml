@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- ==========================================
+         CAMPO 1: Primer atributo (texto)
+         ========================================== -->
+    <EditText
+        android:id="@+id/txt1Alert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:hint="@string/hint_atributo1"
+        android:inputType="text"
+        android:maxLines="1" />
+
+    <!-- ==========================================
+         CAMPO 2: Segundo atributo (texto)
+         ========================================== -->
+    <EditText
+        android:id="@+id/txt2Alert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:hint="@string/hint_atributo2"
+        android:inputType="text"
+        android:maxLines="1" />
+
+    <!-- ==========================================
+         CAMPO 3: Tercer atributo (número)
+         🎯 EN EL EXAMEN: Cambia inputType según necesites
+         ========================================== -->
+    <EditText
+        android:id="@+id/txt3Alert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:hint="@string/hint_atributo3"
+        android:inputType="number"
+        android:maxLines="1" />
+
+    <!-- ==========================================
+         TEXTVIEW OPCIONAL para mostrar información
+         (ej: número de cifras, cálculos, validaciones, etc.)
+         🎯 EN EL EXAMEN: Úsalo si lo necesitas
+         ========================================== -->
+    <TextView
+        android:id="@+id/lblInfoAlert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="@string/lblInfoAlert"
+        android:textAlignment="center"
+        android:textSize="14sp"
+        android:visibility="visible" />
+
+    <!-- ==========================================
+         🎯 NOTAS PARA EL EXAMEN:
+
+         1. Si necesitas más campos, cópialos y añádelos
+
+         2. Tipos de inputType comunes:
+            - text: texto normal
+            - number: solo números
+            - numberDecimal: números con decimales
+            - textCapWords: primera letra en mayúscula
+            - textEmailAddress: email
+            - phone: teléfono
+
+         3. Si necesitas un Spinner/ComboBox:
+
+         <Spinner
+             android:id="@+id/spinnerAlert"
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:layout_margin="8dp" />
+
+         ========================================== -->
+
+</LinearLayout>

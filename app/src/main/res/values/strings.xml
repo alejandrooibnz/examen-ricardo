@@ -1,0 +1,63 @@
+<resources>
+    <!-- ==========================================
+         NOMBRE DE LA APP
+         ========================================== -->
+    <string name="app_name">Examen Ejercicio 2</string>
+    <string name="atributo1">Atributo1</string>
+    <string name="atributo2">Atributo1</string>
+    <string name="atributo3">Atributo1</string>
+    <string name="lblInfoAlert">Informacion Adicional</string>
+
+    <!-- ==========================================
+         TÍTULOS DE ALERTDIALOG
+         ========================================== -->
+    <string name="alert_crear_titulo">Crear nuevo</string>
+    <string name="alert_update_titulo">Modificar</string>
+    <string name="alert_delete_titulo">¿Eliminar?</string>
+    <string name="alert_delete_mensaje">Esta acción no se puede deshacer</string>
+
+    <!-- ==========================================
+         BOTONES
+         ========================================== -->
+    <string name="create">Crear</string>
+    <string name="update">Actualizar</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="accept">Aceptar</string>
+
+    <!-- ==========================================
+         HINTS (Textos de ayuda en campos)
+         🎯 EN EL EXAMEN: Cambiar según tus atributos
+         ========================================== -->
+    <string name="hint_atributo1">Atributo 1</string>
+    <string name="hint_atributo2">Atributo 2</string>
+    <string name="hint_atributo3">Atributo 3</string>
+
+    <!-- ==========================================
+         KEYS PARA GUARDAR/RESTAURAR ESTADO
+         ========================================== -->
+    <string name="key_list">KEY_LISTA</string>
+
+    <!-- ==========================================
+         MENSAJES DE VALIDACIÓN
+         ========================================== -->
+    <string name="mensaje_campos_vacios">Todos los campos son obligatorios</string>
+    <string name="mensaje_campo_invalido">Campo inválido</string>
+    <string name="mensaje_numero_invalido">Debe ser un número válido</string>
+    <string name="mensaje_rango_invalido">Valor fuera de rango</string>
+
+    <!-- ==========================================
+         MENSAJES DE CONFIRMACIÓN
+         ========================================== -->
+    <string name="mensaje_creado">Creado correctamente</string>
+    <string name="mensaje_actualizado">Actualizado correctamente</string>
+    <string name="mensaje_eliminado">Eliminado correctamente</string>
+
+    <!-- ==========================================
+         OTROS MENSAJES
+         ========================================== -->
+    <string name="mensaje_lista_vacia">No hay elementos para mostrar</string>
+    <string name="mensaje_error">Ha ocurrido un error</string>
+
+
+</resources>
